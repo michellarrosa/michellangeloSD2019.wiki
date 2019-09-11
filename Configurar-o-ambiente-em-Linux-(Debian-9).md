@@ -1,4 +1,4 @@
-# Bem vindo ao wiki do sistema de comunicação distribuído Michellangelo!
+# Configurar o ambiente em Linux (Debian 9)
 Aqui vou explicar o passo a passo para:
 * configurar o ambiente em Linux (Debian 9)
 * instalar e operar/executar as dependências e requisitos
